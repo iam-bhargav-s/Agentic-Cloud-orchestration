@@ -1,4 +1,4 @@
-# ☁️ Cloud-FinOps Orchestrator
+# Cloud-FinOps Orchestrator
 
 A **real-time Multi-Region Network Operations Center (NOC)** that intelligently automates AWS infrastructure.
 The orchestrator continuously monitors infrastructure across multiple AWS regions and makes automated routing decisions based on the following priority:
